@@ -38,6 +38,7 @@
 
 							// 3. If they clicked "OK", the request proceeds.
 							// We return a callback to handle the UI update after the server responds.
+							// eslint-disable-next-line @typescript-eslint/no-unused-vars
 							return ({ result, update }) => {
 								update();
 							};
